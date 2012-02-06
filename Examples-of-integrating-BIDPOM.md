@@ -1,6 +1,10 @@
 Here you can find examples of integrating BIDPOM with Selenium's APIs.
 
-# Short sign-in using Selenium’s RC API
+# Selenium RC
+
+## Sign-in
+
+### Example 1
 
     ...
     selenium.click('id=login')
@@ -9,7 +13,7 @@ Here you can find examples of integrating BIDPOM with Selenium's APIs.
     browser_id.sign_in('testaccount@example.com', 'password')
     assert selenium.is_visible('id=logout')
 
-# Long sign-in using Selenium’s RC API
+### Example 2
 
     ...
     selenium.click('id=login')
@@ -22,8 +26,11 @@ Here you can find examples of integrating BIDPOM with Selenium's APIs.
     signin.click_sign_in()
     assert selenium.is_visible('id=logout')
 
-# Short sign-in using Selenium’s WebDriver API
+# WebDriver
 
+## Sign-in
+
+### Example 1
     ...
     selenium.find_element_by_id('login').click()
     from browserid import BrowserID
@@ -31,7 +38,7 @@ Here you can find examples of integrating BIDPOM with Selenium's APIs.
     browser_id.sign_in('testaccount@example.com', 'password')
     assert selenium.find_element_by_id('logout').is_displayed()
 
-# Long sign-in using Selenium’s WebDriver API
+### Example 2
 
     ...
     selenium.find_element_by_id('login').click()

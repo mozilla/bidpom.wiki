@@ -22,7 +22,6 @@ Here you can find examples of integrating BIDPOM with Selenium's APIs.
     signin.email = 'testaccount@example.com'
     signin.click_next()
     signin.password = 'password'
-    signin.click_select_email()
     signin.click_sign_in()
     assert selenium.is_visible('id=logout')
 
@@ -47,6 +46,5 @@ Here you can find examples of integrating BIDPOM with Selenium's APIs.
     signin.email = 'testaccount@example.com'
     signin.click_next()
     signin.password = 'password'
-    signin.click_select_email()
     signin.click_sign_in()
     assert selenium.find_element_by_id('logout').is_displayed()

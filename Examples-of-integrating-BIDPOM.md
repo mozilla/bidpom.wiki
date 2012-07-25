@@ -1,10 +1,8 @@
-Here you can find examples of integrating BIDPOM with Selenium's APIs.
+Here you can find examples of integrating BIDPOM with Selenium.
 
-# WebDriver
+# Sign-in
 
-## Sign-in
-
-### Example 1
+## Example 1
     ...
     selenium.find_element_by_id('login').click()
     from browserid import BrowserID
@@ -12,7 +10,7 @@ Here you can find examples of integrating BIDPOM with Selenium's APIs.
     browser_id.sign_in('testaccount@example.com', 'password')
     assert selenium.find_element_by_id('logout').is_displayed()
 
-### Example 2
+## Example 2
 
     ...
     selenium.find_element_by_id('login').click()

@@ -42,3 +42,12 @@ If the version of BIDPOM has been modified by an upstream change, you will also 
     git fetch upstream
     git merge upstream/master
     git submodule update
+
+# Updating the submodule if the project's owner has changed
+At its inception, bidpom was owned by davehunt, but it was later moved to mozilla ownership. If you first cloned the repo when bidpom was owned by davehunt, and it has not been properly updated since, you are probably experiencing errors like
+
+    12:09:49-~/github/moztrap-tests$ git submodule update
+    fatal: reference is not a tree: 6b000e9e6f0cd1d5aaf3b806abcc7831c939de8d
+    Unable to checkout '6b000e9e6f0cd1d5aaf3b806abcc7831c939de8d' in submodule path 'browserid'
+
+In order to fix this, edit <main project directory>/.git/modules/browserid/config and make sure that the submodule's address is correct.

@@ -3,7 +3,7 @@ This guide will demonstrate how to use BIDPOM as a submodule in your project.
 # Adding the submodule to an existing project
 
     cd ~/workspace/myproject
-    git submodule add git://github.com/davehunt/bidpom.git browserid
+    git submodule add git@github.com:mozilla/bidpom.git browserid
     git commit -m 'Added BrowserID page object model as submodule.'
     git submodule init
 

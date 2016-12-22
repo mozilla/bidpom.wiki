@@ -1,5 +1,3 @@
-# BrowserID Page Object Model
-
 Welcome to the **B**rowser**ID** **P**age **O**bject **M**odel wiki!
 
 ## This project is no longer actively maintained
